@@ -7,10 +7,10 @@ A standalone, browser-based application for composing personalized WhatsApp mess
 ## Installation
 
 1. Extract the ZIP package.
-2. Create a folder named `whatsapp-mail-merge` in your GitHub Pages repository.
+2. Create a folder named `whatsapp-mail-merger` in your GitHub Pages repository.
 3. Upload `index.html`, `whatsapp-mail-merge-v1.0.html`, `README.md` and `icon.png` to that folder.
 4. Commit the files and allow GitHub Pages to publish the site.
-5. Open https://apps.garcez.net/whatsapp-mail-merge/ once deployed.
+5. Open https://apps.garcez.net/whatsapp-mail-merger/ once deployed.
 
 Alternatively, open `index.html` directly in a browser. For consistent local storage, use the same browser and URL each time. On an iPhone, open the published URL in Safari, tap Share, then Add to Home Screen. The included `icon.png` is used for the Home Screen icon and browser favicon. If you previously added the old version, remove that Home Screen shortcut and add the published URL again if the icon does not refresh.
 
